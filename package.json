@@ -1,0 +1,16 @@
+{
+  "name": "exe-hash-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Render-ready SHA-256 hash API for EXE verification",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
